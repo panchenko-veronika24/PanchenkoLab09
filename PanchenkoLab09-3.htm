@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна 9 — Завдання 3 (Панченко)</title>
+    <style type="text/css">
+        /* Клас menu — для виведення елементів меню */
+        .menu {
+            font-family: Arial, sans-serif;
+            font-size: 14pt;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #1a4f72;
+            text-decoration: none;
+            padding: 6px 14px;
+            margin-right: 6px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .menu:hover {
+            background-color: #c62828;
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .menu.active {
+            background-color: #2e7d32;
+        }
+
+        /* Клас small — для невеликих інформаційних повідомлень */
+        .small {
+            font-family: Arial, sans-serif;
+            font-size: 9pt;
+            color: #666666;
+            font-style: italic;
+            border-top: 1px solid #cccccc;
+            padding-top: 6px;
+            margin-top: 30px;
+        }
+
+        /* Основний текст */
+        .main-text {
+            font-family: 'Times New Roman', serif;
+            font-size: 14pt;
+            color: #222222;
+            text-align: justify;
+            text-indent: 30px;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .section-title {
+            font-family: Arial, sans-serif;
+            font-size: 20pt;
+            font-weight: bold;
+            color: #1a4f72;
+            border-bottom: 2px solid #1a4f72;
+            padding-bottom: 4px;
+            margin-top: 24px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Завдання 3. Класи menu та small</h1>
+
+    <!-- Меню сайту -->
+    <div>
+        <a href="#" class="menu active">Головна</a>
+        <a href="#" class="menu">Про сайт</a>
+        <a href="#" class="menu">Контакти</a>
+        <a href="#" class="menu">Допомога</a>
+    </div>
+
+    <!-- Основний вміст -->
+    <div class="section-title">Ласкаво просимо на наш сайт!</div>
+
+    <p class="main-text">
+        Ця сторінка демонструє використання стильових класів <code>.menu</code> та
+        <code>.small</code>. Клас <code>.menu</code> застосовано до навігаційних
+        посилань угорі сторінки, а клас <code>.small</code> — до інформаційних
+        повідомлень унизу.
+    </p>
+
+    <p class="main-text">
+        Меню оформлено у вигляді кнопок із темно-синім фоном. Активний пункт меню
+        («Головна») має зелений фон завдяки додатковому класу <code>.active</code>.
+        При наведенні курсора на пункт меню колір змінюється на червоний.
+    </p>
+
+    <p class="main-text">
+        Клас <code>.small</code> використовується для виведення невеликих інформаційних
+        повідомлень: адреси поточної сторінки, імені автора, дати останнього оновлення
+        тощо.
+    </p>
+
+    <!-- Інформаційні повідомлення класу small -->
+    <div class="small">
+        Поточна сторінка: PanchenkoLab09-3.htm<br>
+        Автор: Панченко Вероніка<br>
+        Останнє оновлення: 2026 рік
+    </div>
+
+    <div class="small">
+        Адреса сайту: https://example.com/lab09<br>
+        Електронна пошта: author@example.com
+    </div>
+</body>
+</html>
